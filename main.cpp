@@ -1124,7 +1124,17 @@ void runGameLoop() {
 // Look for assets beside the executable and in the CLion project directory.
 void selectProjectFolder(const char* executable) {
     namespace fs = std::filesystem;
-#ifdef AISLE_WINDOWS_RELEASE
+#ifdef AISLE_LINUX_RELEASE
+    fs::current_path(fs::canonical("/proc/self/exe").parent_path().parent_path().parent_path());
+    const auto* base=std::getenv("XDG_DATA_HOME");
+    const auto* home=std::getenv("HOME");
+    if((!base || *base!='/') && (!home || !*home))
+        throw std::runtime_error("A writable home directory is required.");
+    const auto data=(base && *base=='/' ? fs::path(base) : fs::path(home)/".local/share")/"aisle0";
+    fs::create_directories(data);
+    checkpointFile=data/"aisle07.sav";
+    gps::GameSettings::file=data/"aisle09.cfg";
+#elif defined(AISLE_WINDOWS_RELEASE)
     std::wstring module(32768,L'\0');
     const DWORD length=GetModuleFileNameW(nullptr,module.data(),DWORD(module.size()));
     if(!length || length>=module.size()) throw std::runtime_error("Cannot locate AISLE 0.");

@@ -14,6 +14,7 @@ shaders/** -text
 *.mp4 binary
 *.gif binary
 Installer/AppRun text eol=lf
+*.sh text eol=lf
 *.deb binary
 OpenGL_dev_libs/** linguist-vendored
 stb_image.h linguist-vendored

@@ -1,24 +1,16 @@
 #!/bin/sh
 set -eu
 root=$(dirname "$(readlink -f "$0")")
-release=https://github.com/meradarius299/AISLE-0/releases/latest
-
-# Use the host's desktop tools before loading the game's private libraries.
-if [ "$#" -eq 0 ] && command -v curl >/dev/null && command -v zenity >/dev/null; then
-    current=$(cat "$root/linux-version.txt")
-    latest=$(curl -q -fsL --proto '=https' --max-time 4 --max-filesize 16 \
-        "$release/download/linux-version.txt" 2>/dev/null) || latest=
-    case "$latest" in
-        ''|*[!0-9]*) ;;
-        *)
-            if [ "$latest" -gt "$current" ] 2>/dev/null; then
-                if zenity --question --title="AISLE 0 · Update available" \
-                    --text="Linux build $latest is available. Open the download page?" \
-                    --ok-label="View downloads" --cancel-label="Play current version"; then
-                    if xdg-open "$release"; then exit 0; fi
-                fi
-            fi ;;
-    esac
+# Keep the package manager's files and the mounted AppImage read-only.
+if [ "$#" -eq 0 ] && command -v python3 >/dev/null; then
+    active=${XDG_DATA_HOME:-"$HOME/.local/share"}/aisle0/builds/current
+    if [ -x "$active/usr/bin/aisle0" ] && [ -f "$active/linux_update.py" ] &&
+       [ "$(cat "$active/linux-version.txt")" -gt "$(cat "$root/linux-version.txt")" ]; then
+        root=$(readlink -f "$active")
+    fi
+    if python3 -IB "$root/linux_update.py"; then
+        if [ -x "$active/usr/bin/aisle0" ]; then root=$(readlink -f "$active"); fi
+    fi
 fi
 
 export LD_LIBRARY_PATH="$root/usr/lib${LD_LIBRARY_PATH:+:$LD_LIBRARY_PATH}"

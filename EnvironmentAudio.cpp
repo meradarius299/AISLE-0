@@ -1,7 +1,11 @@
 #include "EnvironmentAudio.hpp"
 #include <glm/gtc/matrix_transform.hpp>
+#ifdef _WIN32
 #include <windows.h>
 #include <xaudio2.h>
+#else
+#include "AudioLinux.hpp"
+#endif
 #include <iostream>
 
 namespace gps {

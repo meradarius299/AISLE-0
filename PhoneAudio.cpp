@@ -1,7 +1,11 @@
 #include "PhoneAudio.hpp"
 #include "EnvironmentAudio.hpp"
+#ifdef _WIN32
 #include <windows.h>
 #include <xaudio2.h>
+#else
+#include "AudioLinux.hpp"
+#endif
 #include <cstring>
 #include <fstream>
 #include <iostream>
@@ -62,7 +66,9 @@ std::vector<float> loadClip(const char* path,int channels) {
 }
 
 PhoneAudio::PhoneAudio() {
+#ifdef _WIN32
     ownsCOM=SUCCEEDED(CoInitializeEx(nullptr,COINIT_MULTITHREADED));
+#endif
     const WAVEFORMATEX fmt{WAVE_FORMAT_IEEE_FLOAT,1,rate,rate*4,4,32,0};
     if(FAILED(XAudio2Create(&engine)) || FAILED(engine->CreateMasteringVoice(&output,2)) ||
        FAILED(engine->CreateSourceVoice(&voice,&fmt))) {
@@ -111,7 +117,9 @@ PhoneAudio::~PhoneAudio() {
     if(voice) voice->DestroyVoice();
     if(output) output->DestroyVoice();
     if(engine) engine->Release();
+#ifdef _WIN32
     if(ownsCOM) CoUninitialize();
+#endif
 }
 
 void PhoneAudio::mix(const GameSettings& options,bool menu,float dt) {

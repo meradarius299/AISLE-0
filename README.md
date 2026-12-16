@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <b>Alpha Demo · v0003</b>　/　OpenGL 4.1　/　<a href="https://github.com/meradarius299/AISLE-0/releases/latest/download/AISLE_0-x86_64.AppImage"><b>Portable Linux AppImage ↓</b></a><br><br>
+  <b>Alpha Demo · Linux v0004 · Windows v0003</b>　/　OpenGL 4.1　/　<a href="https://github.com/meradarius299/AISLE-0/releases/latest/download/AISLE_0-x86_64.AppImage"><b>Portable Linux AppImage ↓</b></a><br><br>
   <a href="#cinematic-tour">Video</a>　·　<a href="#screenshots">Screenshots</a>　·　<a href="#installation">Installation</a>　·　<a href="#controls">Controls</a>　·　<a href="https://github.com/meradarius299/AISLE-0/releases/latest">Release notes</a>
 </p>
 
@@ -81,11 +81,16 @@ If FUSE is unavailable, run `./AISLE_0-x86_64.AppImage --appimage-extract-and-ru
 
 ## Updates
 
-**Windows** checks for a newer build at launch. When the **Update available** window appears, choose **Update** to install it or **Play current version** to keep playing.
+**Windows and Linux** check for updates when the game starts. If a newer build is available, the **Update available** window shows its version and download size.
+
+- **Update** downloads the files, verifies their SHA-256 checksums, installs the update and starts the game.
+- **Play current version** starts the installed build immediately. You can decide again next time.
 
 <p align="center"><img src="docs/media/update.png" width="460" alt="Windows update prompt showing the new version, download size and option to keep playing"></p>
 
-**Linux** checks at launch when `curl` and `zenity` are available. Choose **View downloads** to open the release page with `xdg-open`, or **Play current version** to continue. Install the new DEB or replace the AppImage to update.
+**Moving from Linux v0003?** Install the [v0004 or later DEB](https://github.com/meradarius299/AISLE-0/releases/latest/download/AISLE_0_Setup_amd64.deb) once, or replace your old [AppImage](https://github.com/meradarius299/AISLE-0/releases/latest/download/AISLE_0-x86_64.AppImage). The old launcher can only open the download page.
+
+Linux updates work for both formats. They install per user in `$XDG_DATA_HOME/aisle0/builds` (normally `~/.local/share/aisle0/builds`). The original DEB or AppImage remains in place. Both launchers use the updated build without an administrator password. For the portable version, use Python 3.11 or newer with Tk or Zenity and trusted CA certificates. On Ubuntu, the DEB installs the required dependencies.
 
 Both versions start offline if the check fails. For GitHub notifications, select **Watch → Custom → Releases** at the top of this repository.
 

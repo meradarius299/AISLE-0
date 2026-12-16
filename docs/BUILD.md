@@ -33,24 +33,32 @@ If you distribute a derived version (fork), configure the URL of your own catalo
 
 ## Linux x86-64
 
-The CMake target in this checkout builds the Windows game. Linux packaging starts from a trusted native AISLE 0 AppImage, such as the one in [v0003](https://github.com/meradarius299/AISLE-0/releases/download/v0003-alpha-demo/AISLE_0-x86_64.AppImage). It preserves the Linux executable, bundled libraries, notices and game assets. To ship gameplay changes, supply a new native Linux build.
+### Build a Linux update
 
-Run on Ubuntu 24.04 with Python 3.11 or newer, `squashfs-tools` and `dpkg`. Give the input AppImage execute permission and keep the output directory separate from the input.
+On Windows, run **`Creeaza-update-linux.cmd`** with Ubuntu 24.04 installed in WSL 2. On Ubuntu, run **`./Creeaza-update-linux.sh`** from the project root. Both commands recompile the C++ game and package the current assets. They keep the AppImage runtime, libraries and notices from the supplied Linux build.
+
+Use Ubuntu 24.04 x86-64 with a graphical session or WSLg and OpenGL 4.1. Install the build tools once.
 
 ```bash
-chmod +x ./AISLE_0-x86_64.AppImage
-python3 tools/package_linux.py ./AISLE_0-x86_64.AppImage --version 3
-cd Distribuire/Linux
-./AISLE_0-x86_64.AppImage --smoke-test
-sudo apt install ./AISLE_0_Setup_amd64.deb
-aisle0 --smoke-test
-sha256sum AISLE_0-x86_64.AppImage AISLE_0_Setup_amd64.deb linux-version.txt > SHA256SUMS-Linux.txt
+sudo apt install g++ python3 python3-tk squashfs-tools dpkg libfaudio-dev libglew-dev libglfw3-dev
 ```
 
-The DEB installs the game under `/opt/aisle0`, a launcher in `/usr/bin` and a desktop entry. The portable AppImage uses the same launcher. Both read [linux-version.txt](https://github.com/meradarius299/AISLE-0/releases/latest/download/linux-version.txt) on normal startup if the desktop tools are available. Increment `--version` for newer Linux builds. Include both packages, the version file and the checksums in the draft release.
+If development headers are missing, the builder uses `apt-get download` to unpack headers privately for the duration of the build.
+
+1. On a fresh checkout, place a trusted [Linux AppImage](https://github.com/meradarius299/AISLE-0/releases/latest/download/AISLE_0-x86_64.AppImage) at `Distribuire/AISLE_0-x86_64.AppImage` and give it execute permission. An existing `Distribuire/Linux/AISLE_0-x86_64.AppImage` also works. To use a different template, pass its path to the script.
+2. Keep `Actualizari/Linux` between builds. It stores the manifest, catalog and ZIP history. With no history, the builder starts a new base above the template version. Use the latest template when starting fresh. Use `--full` to force a new base or `--version N` to choose a higher version.
+3. Run the script. It compares SHA-256 hashes, skips unchanged builds, and tests startup and the cinematic tour before writing packages. Deleting a file creates a new base. Other updates accumulate changes since the base, including files reverted after an earlier patch.
+4. Run `python3 tests/test_linux_updates.py -v` and `(cd Distribuire/Linux && sha256sum -c SHA256SUMS-Linux.txt)`. Test both the AppImage and the DEB before publishing.
+5. Upload **`SHA256SUMS-Linux.txt` and each file it lists** from `Distribuire/Linux`. Include the DEB, AppImage, `linux-version.txt` for older launchers, `linux-updates.json`, the full Linux ZIP and the cumulative patch when present.
+
+### How Linux updates work
+
+The DEB installs under `/opt/aisle0` with a launcher in `/usr/bin` and an applications menu entry. The portable AppImage uses the same [launcher](../Installer/AppRun). Both read the [Linux catalog](https://github.com/meradarius299/AISLE-0/releases/latest/download/linux-updates.json) at normal startup. The updater uses Python 3.11+ with Tk or Zenity. It skips checks for `--smoke-test`.
+
+**Update** fetches a cumulative patch on the same base or the full base plus any patch when the base changes. It verifies the downloads, stages files separately, checks each file and atomically switches the active build. **Play current version** skips the download. Player profiles stay separate from the updates in `~/.local/share/aisle0/builds` or the equivalent XDG data directory. Each user updates independently. The DEB package version and original AppImage remain unchanged.
 
 ## Publishing updates
 
 Publish as **Latest** only after testing downloads for both platforms. Keep both sets of assets in the new release even if only one platform changes. The launchers use stable URLs under `releases/latest/download/`.
 
-For a fork, point [Installer/updates.txt](../Installer/updates.txt) and [Installer/AppRun](../Installer/AppRun) at your own release before packaging.
+For a fork, point [Installer/updates.txt](../Installer/updates.txt) and [Installer/linux_update.py](../Installer/linux_update.py) at your own release before packaging.
