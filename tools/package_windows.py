@@ -40,12 +40,12 @@ def archive_previous(folder, catalog):
         try:
             archive.mkdir(parents=True, exist_ok=True)
             if archive.resolve() != folder.parent.resolve() / "Arhiva" / "Windows":
-                raise OSError("Destinatia arhivei a fost redirectionata.")
+                raise OSError("The archive destination was redirected.")
             if target.exists():
-                raise FileExistsError(f"Exista deja {target}")
+                raise FileExistsError(f"File already exists {target}")
             path.rename(target)
         except OSError as exc:
-            print(f"Am pastrat {path.name} in Windows. Arhivare nereusita: {exc}")
+            print(f"Kept {path.name} in Windows. Archiving failed: {exc}")
 
 
 def digest(path):
@@ -112,14 +112,14 @@ def build_setup():
     feed = ROOT / "Installer" / "updates.txt"
     if feed.is_file():
         if not feed.read_text(encoding="utf-8-sig").strip().startswith("https://"):
-            raise ValueError("Installer/updates.txt trebuie sa contina adresa HTTPS a catalogului.")
+            raise ValueError("Installer/updates.txt must contain the HTTPS URL of the update catalog.")
         resources.append(feed)
     setup = BUILD / "AISLE_0_Setup.exe"
     subprocess.run([*compiler, f"/out:{setup}", *[f"/resource:{p},{p.name}" for p in resources],
                     *sources], cwd=ROOT, check=True)
     setup.replace(OUTPUT / setup.name)
-    print(f"Installer Windows: {OUTPUT / setup.name}")
-    print(f"Actualizari Windows v{meta['version']:04d}: {HISTORY}")
+    print(f"Windows installer: {OUTPUT / setup.name}")
+    print(f"Windows updates v{meta['version']:04d}: {HISTORY}")
 
 
 def publish(executable, *, full_build=False):
@@ -146,7 +146,7 @@ def publish(executable, *, full_build=False):
         for name, value in hashes.items()
     ):
         write_catalog(history, release, filename)
-        print(f"Jocul este deja la zi. Ultima arhiva: {history / filename}")
+        print(f"The game is up to date. Latest archive: {history / filename}")
         return
 
     with tempfile.TemporaryDirectory(dir=BUILD) as tmp:
@@ -156,9 +156,9 @@ def publish(executable, *, full_build=False):
             path.parent.mkdir(parents=True, exist_ok=True)
             shutil.copyfile(source, path)
             if digest(path) != hashes[name]:
-                raise RuntimeError(f"Fisier modificat in timpul copierii: {name}")
+                raise RuntimeError(f"File changed while copying: {name}")
         (stage / VERSION).write_text(json.dumps(release, indent=2), encoding="utf-8")
-        print("Verific pornirea jocului si cadrele turului...", flush=True)
+        print("Checking game startup and cinematic tour frames...", flush=True)
         subprocess.run([stage / GAME, "--smoke-test"], cwd=stage, check=True,
                        stdout=subprocess.DEVNULL, timeout=180)
         if not unchanged:
@@ -168,7 +168,7 @@ def publish(executable, *, full_build=False):
                     archive.write(stage / name, name)
             with zipfile.ZipFile(stage / filename) as archive:
                 if archive.testzip() is not None:
-                    raise RuntimeError("Verificarea arhivei a esuat.")
+                    raise RuntimeError("Archive verification failed.")
 
         # Publish only after the staging build passed. Keep the last ZIP
         # authoritative until all local files have been refreshed.
@@ -188,7 +188,7 @@ def publish(executable, *, full_build=False):
         if not unchanged:
             (stage / filename).rename(history / filename)
         write_catalog(history, release, filename)
-    print(f"Ultima arhiva: {history / filename}")
+    print(f"Latest archive: {history / filename}")
 
 
 if __name__ == "__main__":
@@ -197,6 +197,6 @@ if __name__ == "__main__":
         try:
             msvcrt.locking(lock.fileno(), msvcrt.LK_NBLCK, 1)
         except OSError:
-            sys.exit("Alta actualizare este deja in curs.")
+            sys.exit("Another update is already in progress.")
         publish(executable, full_build="--full" in sys.argv[2:])
         build_setup()

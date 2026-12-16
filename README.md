@@ -1,75 +1,108 @@
 <p align="center">
-  <img src="docs/media/cover.png" width="100%" alt="AISLE 0 · Night Shift · Alpha Demo pentru Windows x64">
+  <img src="docs/media/cover.png" width="100%" alt="AISLE 0 · Night Shift · Alpha Demo for Windows and Linux">
 </p>
 
-<h3 align="center">Ai închis casa 02. De ce mai sună telefonul de la subsol?</h3>
+<h3 align="center">Register 02 is closed. Why is the phone still ringing downstairs?</h3>
 
 <p align="center">
-  <a href="https://github.com/meradarius299/AISLE-0/releases/latest/download/AISLE_0_Setup.exe"><img src="docs/media/download.svg" width="360" alt="Descarcă Alpha Demo cu installer pentru Windows x64"></a>
+  <a href="https://github.com/meradarius299/AISLE-0/releases/latest/download/AISLE_0_Setup.exe"><img src="docs/media/download.svg" width="43%" alt="Download the Windows x64 installer"></a>
+  &nbsp;
+  <a href="https://github.com/meradarius299/AISLE-0/releases/latest/download/AISLE_0_Setup_amd64.deb"><img src="docs/media/linux.svg" width="43%" alt="Download the Linux x86-64 installer for Ubuntu"></a>
 </p>
 
 <p align="center">
-  <b>v0003</b> · 197 MiB · Windows x64 · OpenGL 4.1<br>
-  <a href="#tur-cinematic">Video</a>　·　<a href="#galerie">Capturi din joc</a>　·　<a href="#instalare">Instalare</a>　·　<a href="https://github.com/meradarius299/AISLE-0/releases/latest">Ultima versiune</a>
+  <b>Alpha Demo · v0003</b>　/　OpenGL 4.1　/　<a href="https://github.com/meradarius299/AISLE-0/releases/latest/download/AISLE_0-x86_64.AppImage"><b>Portable Linux AppImage ↓</b></a><br><br>
+  <a href="#cinematic-tour">Video</a>　·　<a href="#screenshots">Screenshots</a>　·　<a href="#installation">Installation</a>　·　<a href="#controls">Controls</a>　·　<a href="https://github.com/meradarius299/AISLE-0/releases/latest">Release notes</a>
 </p>
 
-## Tura de noapte
+## Night shift
 
-În **AISLE 0**, un joc horror la persoana întâi, tura ta începe la trecerea de pietoni din fața unui magazin deschis non-stop. Închide casa 02, găsește cartela 013 și intră în depozit. Dincolo de ușa pentru angajați te așteaptă un lift de marfă.
+**AISLE 0** is a first-person horror game. Your shift starts across the road from a 24-hour convenience store. Close register 02, find keycard 013 and head through the staff door. A freight elevator is waiting on the other side.
 
-La subsol, lumina lanternei te ajută să găsești panoul electric, dar bateriile se consumă. Ascultă pașii de pe coridor. Păstrează fragmentele de bon. Iar dacă găsești ecusonul Marei Vale, verifică jurnalul înainte să închei tura. **Există două finaluri.**
+Downstairs, you’ll need your flashlight to find the breaker panel. Batteries run out. Footsteps carry through the halls. Keep the torn receipts, and if you find Mara Vale’s badge, check your shift log before you clock out. **There are two ways to end the night.**
 
-## Tur cinematic
+## Cinematic tour
 
 <p align="center">
-  <a href="https://github.com/meradarius299/AISLE-0/releases/download/v0003-alpha-demo/AISLE-0.mp4"><img src="docs/media/preview.webp" width="82%" alt="Secvență animată din joc, de la intrarea în magazin până la telefonul din subsol"></a><br>
-  <a href="https://github.com/meradarius299/AISLE-0/releases/download/v0003-alpha-demo/AISLE-0.mp4"><b>▶ Descarcă videoclipul cu sunet</b></a>　·　00:32　·　720p　·　MP4
+  <a href="https://github.com/meradarius299/AISLE-0/releases/download/v0003-alpha-demo/AISLE-0.mp4"><img src="docs/media/preview.webp" width="82%" alt="Animated in-game footage of the store entrance, freight elevator and basement phone"></a><br>
+  <a href="https://github.com/meradarius299/AISLE-0/releases/download/v0003-alpha-demo/AISLE-0.mp4"><b>▶ Download the full video with sound</b></a>　·　00:32　·　720p　·　MP4
 </p>
 
-Cele opt secvențe sunt capturate direct din motorul jocului, cu muzică și efecte sonore din AISLE 0. Poți explora singur turul din meniul principal cu **F1**. Folosește săgețile pentru a schimba scena, **Space** pentru pauză și **H** pentru a ascunde explicațiile tehnice.
+All eight shots were captured in the game engine. The music and sound effects come from AISLE 0. Press **F1** on the main menu to explore the tour yourself. Use **← / →** to switch scenes, **Space** to pause and **H** to hide the technical notes.
 
-## Galerie
+## Screenshots
 
-| 01  ·  Ultima mașină de pe stradă | 02  ·  Deschis non-stop |
+| 01  ·  The crossing | 02  ·  Open all night |
 |:---:|:---:|
-| [![Trecerea de pietoni sub luminile stradale](docs/media/crossing.jpg)](docs/media/crossing.jpg) | [![Intrarea în magazin noaptea](docs/media/store.jpg)](docs/media/store.jpg) |
-| **03  ·  Printre rafturi** | **04  ·  Liftul de marfă 013** |
-| [![Rafturi în magazin](docs/media/aisle.jpg)](docs/media/aisle.jpg) | [![Liftul din depozit](docs/media/freight.jpg)](docs/media/freight.jpg) |
-| **05  ·  Apelul** | **06  ·  Ultimul disc** |
-| [![Telefonul în lumina lanternei](docs/media/call.jpg)](docs/media/call.jpg) | [![Gramofonul și ceasul digital](docs/media/gramophone.jpg)](docs/media/gramophone.jpg) |
-| **07  ·  Sub apă** | **08  ·  Palierul** |
-| [![Încăperea inundată](docs/media/pool.jpg)](docs/media/pool.jpg) | [![Scara dublă din conac](docs/media/landing.jpg)](docs/media/landing.jpg) |
+| [![Cars at the crosswalk under streetlights](docs/media/crossing.jpg)](docs/media/crossing.jpg) | [![Store entrance at night](docs/media/store.jpg)](docs/media/store.jpg) |
+| **03  ·  Aisle zero** | **04  ·  Freight 013** |
+| [![A row of stocked shelves](docs/media/aisle.jpg)](docs/media/aisle.jpg) | [![The freight elevator past the staff door](docs/media/freight.jpg)](docs/media/freight.jpg) |
+| **05  ·  The call** | **06  ·  The last record** |
+| [![A wall phone caught in the flashlight beam](docs/media/call.jpg)](docs/media/call.jpg) | [![Gramophone next to a digital clock](docs/media/gramophone.jpg)](docs/media/gramophone.jpg) |
+| **07  ·  Below the surface** | **08  ·  The landing** |
+| [![A flooded brick chamber](docs/media/pool.jpg)](docs/media/pool.jpg) | [![Twin staircases in the mansion](docs/media/landing.jpg)](docs/media/landing.jpg) |
 
-## Instalare
+## Installation
 
-1. Descarcă [**AISLE_0_Setup.exe**](https://github.com/meradarius299/AISLE-0/releases/latest/download/AISLE_0_Setup.exe). Installerul include jocul complet pentru această versiune Alpha Demo.
-2. Deschide fișierul, alege un folder gol și apasă **Install**. Ai nevoie de aproximativ 670 MiB liberi pentru instalare, pe lângă fișierul descărcat.
-3. Lasă bifată opțiunea de pornire și apasă **Finish**. Poți crea și o scurtătură pe desktop.
+Choose one download. Each includes the game and its assets. You’ll need an x86-64 computer and a graphics driver with OpenGL 4.1 support.
 
-<p align="center"><img src="docs/media/setup.png" width="690" alt="Installer AISLE 0 Alpha Demo cu alegerea folderului și a scurtăturii"></p>
+| Platform | Download | Size |
+|---|---|---:|
+| Windows x64 | [Windows installer · EXE](https://github.com/meradarius299/AISLE-0/releases/latest/download/AISLE_0_Setup.exe) | 197 MiB |
+| Ubuntu 24.04 x86-64 | [Linux installer · DEB](https://github.com/meradarius299/AISLE-0/releases/latest/download/AISLE_0_Setup_amd64.deb) | 187 MiB |
+| Linux x86-64 · glibc 2.38+ | [Portable AppImage](https://github.com/meradarius299/AISLE-0/releases/latest/download/AISLE_0-x86_64.AppImage) | 189 MiB |
 
-### Cum afli când apare un update
+### Windows
 
-La fiecare pornire cu acces la internet, jocul instalat verifică ultima versiune publicată pe GitHub. Dacă găsește o versiune mai nouă, apare fereastra **Update available**, cu numărul versiunii și dimensiunea descărcării. Alege **Update** pentru instalare sau **Play current version** pentru a continua tura. Dacă ești offline sau verificarea expiră, jocul pornește cu versiunea instalată.
+Open **AISLE_0_Setup.exe**, choose an empty folder and click **Install**. Allow about 670 MiB of free space in addition to the download. You can create a desktop shortcut and launch the game when you click **Finish**. The Alpha Demo installer is unsigned.
 
-<p align="center"><img src="docs/media/update.png" width="460" alt="Notificarea de actualizare de la v0002 la v0003, cu opțiunile Play current version și Update"></p>
+<p align="center"><img src="docs/media/setup.png" width="690" alt="Windows installer with destination folder and desktop shortcut options"></p>
 
-Pentru notificări pe GitHub la fiecare publicare, alege **Watch → Custom → Releases** în partea de sus a paginii proiectului.
+### Ubuntu
 
-### Comenzi
+Open **AISLE_0_Setup_amd64.deb** with your software installer or run this command from the download folder.
 
-| Taste | Acțiune | Taste | Acțiune |
+```bash
+sudo apt install ./AISLE_0_Setup_amd64.deb
+```
+
+Find **AISLE 0** in the applications menu or run `aisle0` in a terminal. To uninstall, run `sudo apt remove aisle0`.
+
+### Portable Linux
+
+From the download folder, make the AppImage executable and launch it.
+
+```bash
+chmod +x AISLE_0-x86_64.AppImage
+./AISLE_0-x86_64.AppImage
+```
+
+If FUSE is unavailable, run `./AISLE_0-x86_64.AppImage --appimage-extract-and-run`. Use a graphical desktop with X11 or XWayland.
+
+## Updates
+
+**Windows** checks for a newer build at launch. When the **Update available** window appears, choose **Update** to install it or **Play current version** to keep playing.
+
+<p align="center"><img src="docs/media/update.png" width="460" alt="Windows update prompt showing the new version, download size and option to keep playing"></p>
+
+**Linux** checks at launch when `curl` and `zenity` are available. Choose **View downloads** to open the release page with `xdg-open`, or **Play current version** to continue. Install the new DEB or replace the AppImage to update.
+
+Both versions start offline if the check fails. For GitHub notifications, select **Watch → Custom → Releases** at the top of this repository.
+
+## Controls
+
+| Input | Action | Input | Action |
 |---|---|---|---|
-| **W A S D** · mouse | Mișcare și privire | **E** · clic stânga | Interacțiune sau colectare |
-| **Shift** · **Ctrl** | Alergare și ghemuire | **F** · **R** | Lanternă și schimbarea bateriilor |
-| **Space** | Săritură | **Tab** · **J** | Inventar și jurnal |
-| **H** | Medicamente | **G** · clic dreapta | Lasă obiectul din inventar |
-| **Esc** | Pauză și setări | **F11** | Ecran complet |
+| **W A S D** · Mouse | Move and look | **E** · Left click | Interact or collect |
+| **Shift** · **Ctrl** | Sprint or crouch | **F** · **R** | Toggle flashlight or replace batteries |
+| **Space** | Jump | **Tab** · **J** | Inventory or shift log |
+| **H** | Take medicine | **G** · Right click | Drop an item from inventory |
+| **Esc** | Pause and settings | **F11** | Toggle fullscreen |
 
-Salvează din **Esc → Settings**. Versiunea instalată păstrează progresul și preferințele în `%LOCALAPPDATA%\AISLE 0`, separat de fișierele jocului.
+Save via **Esc → Settings**. Windows keeps player data in `%LOCALAPPDATA%\AISLE 0`. Linux uses `$XDG_DATA_HOME/aisle0`, which defaults to `~/.local/share/aisle0`.
 
 ---
 
-**Alpha Demo** · Jocul este în dezvoltare. Dacă găsești o problemă, [deschide un raport](https://github.com/meradarius299/AISLE-0/issues/new) cu versiunea, placa video și pașii prin care poți reproduce problema.
+**Alpha Demo** · Found a bug? [Open an issue](https://github.com/meradarius299/AISLE-0/issues/new) with your game version, operating system, graphics card and steps to reproduce it.
 
-[Compilare și actualizări](docs/BUILD.md) · [Sursele audio](models/audio/sources.txt) · [Modele și obiecte](models/shift07/CREDITS_07.txt) · [Trafic](models/traffic/Surse.txt) · [Resurse CC0](models/convenience/License_Rgsdev.txt)
+[Build and packaging guide](docs/BUILD.md) · [Audio credits](models/audio/sources.txt) · [Props and models](models/shift07/CREDITS_07.txt) · [Vehicles](models/traffic/Surse.txt) · [CC0 assets](models/convenience/License_Rgsdev.txt)

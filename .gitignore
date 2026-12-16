@@ -20,6 +20,7 @@ cmake-build-*/
 *.zip
 *.exe
 *.AppImage
+*.deb
 *.pdb
 *.ilk
 *.user

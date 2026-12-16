@@ -1,41 +1,39 @@
-AISLE 0 · 03.6 · Sursele modelelor 3D
+AISLE 0 - 03.6 - Vehicle model credits
 
-Modelele folosite în joc se află în subdirectorul passenger.
-Sursa este arhiva generic-passenger-car-pack.zip furnizată pentru proiect.
-Am exportat caroseriile și roțile din source/fab.fbx în metri, cu fața spre
-−Z și axa verticală Y. Hatchback-ul este parcat lângă magazin. Celelalte
-nouă modele formează grupul din care se aleg șase mașini pentru trafic.
+The models used in the game are in the passenger subdirectory. They come
+from generic-passenger-car-pack.zip, supplied with the project. The bodies
+and wheels were exported from source/fab.fbx in meters, facing -Z with Y up.
+The hatchback is parked outside the store. Six of the other nine vehicles
+are selected for moving traffic.
 
-Texturile provin din directorul textures al arhivei. Pentru Coupe am
-folosit wheel_1_Diffuse.png, deoarece wheel_F_Diffuse.png lipsește.
-Materialele folosesc coordonatele UV originale cu decalaje întregi pe U.
-Shaderul basic.frag distinge astfel caroseria (0), geamurile (2),
-farurile (4), stopurile (6) și celelalte lentile (8).
+Textures come from the textures directory. The coupe uses wheel_1_Diffuse.png
+because wheel_F_Diffuse.png was missing. The materials use the original UV
+coordinates with integer U offsets. The basic.frag shader distinguishes
+bodywork (0), windows (2), headlights (4), taillights (6) and other lenses (8).
 
-Modelele anterioare, păstrate separat în directorul traffic
+Earlier models kept in the traffic directory
 Free Low Poly Vehicles Pack by Rgsdev
-Autor – Raphael Gonçalves (Rgsdev)
-Licență declarată de autor – CC0 1.0
+Author - Raphael Gonçalves (Rgsdev)
+License stated by the author - CC0 1.0
 https://creativecommons.org/publicdomain/zero/1.0/
 
-Pagina de unde a fost luat pachetul
+Asset page
 https://opengameart.org/content/free-low-poly-vehicles-pack
 
-Arhiva FBX originală
+Original FBX archive
 https://opengameart.org/sites/default/files/free_low_poly_vehicles_pack_by_rgsdev.zip
 
-Același pachet pe Sketchfab, pentru vizualizare 3D
+3D preview on Sketchfab
 https://sketchfab.com/3d-models/free-low-poly-vehicles-pack-cb7640039e7a40679a53be705ebff50e
 
-Variante folosite – Sedan, SUV, Taxi, Van, Hatchback, Sports.
-În Blender 4.3.2 am adaptat scara și axele, am separat roțile și am
-refăcut UV-urile pentru materiale. Culorile originale erau definite în
-FBX. PNG-urile sunt atlase create pentru acest proiect, cu ajustări de
-culoare, plăcuțe fictive și detalii. Caroseriile folosesc orientarea -Z
-și axa verticală Y. Fiecare model *_wheel.obj are originea pe osie și
-se refolosește de patru ori. Cele două variante OBJ folosesc același PNG.
+Variants used - Sedan, SUV, Taxi, Van, Hatchback, Sports.
+Blender 4.3.2 was used to adjust the scale and axes, separate the wheels
+and remap UVs. The original colors were defined in FBX. The PNG atlases
+were created for this project with color adjustments, fictional license
+plates and extra details. Bodies face -Z with Y up. Each *_wheel.obj is
+centered on its axle and reused four times. Both OBJ variants share a PNG.
 
-Zona de întoarcere turn.obj este o extensie adaptată în Blender la strada
-din PG_PROJECT.zip. turn_color.jpg și turn_spec.jpg provin din copiile
-redimensionate ale texturilor straight_color.jpg și straight_spec.jpg.
-Resursele străzii se supun licenței lor inițiale, separat de pachetul Rgsdev.
+The turning area in turn.obj extends the street from PG_PROJECT.zip.
+turn_color.jpg and turn_spec.jpg are resized copies of straight_color.jpg
+and straight_spec.jpg. The original license for the street assets applies
+separately from the Rgsdev pack.

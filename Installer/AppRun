@@ -1,0 +1,25 @@
+#!/bin/sh
+set -eu
+root=$(dirname "$(readlink -f "$0")")
+release=https://github.com/meradarius299/AISLE-0/releases/latest
+
+# Use the host's desktop tools before loading the game's private libraries.
+if [ "$#" -eq 0 ] && command -v curl >/dev/null && command -v zenity >/dev/null; then
+    current=$(cat "$root/linux-version.txt")
+    latest=$(curl -q -fsL --proto '=https' --max-time 4 --max-filesize 16 \
+        "$release/download/linux-version.txt" 2>/dev/null) || latest=
+    case "$latest" in
+        ''|*[!0-9]*) ;;
+        *)
+            if [ "$latest" -gt "$current" ] 2>/dev/null; then
+                if zenity --question --title="AISLE 0 · Update available" \
+                    --text="Linux build $latest is available. Open the download page?" \
+                    --ok-label="View downloads" --cancel-label="Play current version"; then
+                    if xdg-open "$release"; then exit 0; fi
+                fi
+            fi ;;
+    esac
+fi
+
+export LD_LIBRARY_PATH="$root/usr/lib${LD_LIBRARY_PATH:+:$LD_LIBRARY_PATH}"
+exec "$root/usr/bin/aisle0" "$@"

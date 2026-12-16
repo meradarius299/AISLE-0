@@ -1,11 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="424" height="74" viewBox="0 0 424 74" role="img" aria-label="Descarcă Alpha Demo pentru Windows x64">
+<svg xmlns="http://www.w3.org/2000/svg" width="424" height="74" viewBox="0 0 424 74" role="img" aria-label="Download Alpha Demo for Windows x64">
   <rect x="1" y="1" width="422" height="72" rx="8" fill="#ffbb4d"/>
   <g stroke="#0a1317" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none">
     <path d="M37 20v22m-9-9 9 9 9-9M23 45v7h28v-7"/>
   </g>
   <g fill="#0a1317" font-family="Segoe UI,DejaVu Sans,sans-serif">
-    <text x="74" y="33" font-weight="bold" font-size="21">Descarcă Alpha Demo</text>
-    <text x="75" y="54" font-size="13" font-weight="bold" letter-spacing="1.6">WINDOWS x64   /   INSTALLER</text>
+    <text x="74" y="33" font-weight="bold" font-size="19">Download for Windows</text>
+    <text x="75" y="54" font-size="13" font-weight="bold" letter-spacing="1.6">x64   /   EXE INSTALLER</text>
     <path d="M347 20h4v34h-4zM355 20h2v34h-2zM361 20h7v34h-7zM371 20h3v34h-3zM378 20h2v34h-2zM384 20h5v34h-5zM393 20h2v34h-2zM399 20h3v34h-3z"/>
   </g>
 </svg>
