@@ -1,0 +1,6 @@
+newmtl wheel
+Kd 1 1 1
+map_Kd wheel_e.png
+newmtl paint
+Kd 1 1 1
+map_Kd suv.png

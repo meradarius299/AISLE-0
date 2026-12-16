@@ -1,0 +1,28 @@
+# Player profiles and temporary saves, in any folder
+*.[sS][aA][vV]*
+*.[cC][fF][gG]*
+*.tmp
+*.log
+.env*
+*.pem
+*.pfx
+
+# Local projects, build products and release staging
+.idea/
+.vs/
+.vscode/
+cmake-build-*/
+/build*/
+/out/
+/Actualizari/
+/Distribuire/
+/Prezentare/
+*.zip
+*.exe
+*.AppImage
+*.pdb
+*.ilk
+*.user
+__pycache__/
+Thumbs.db
+.DS_Store

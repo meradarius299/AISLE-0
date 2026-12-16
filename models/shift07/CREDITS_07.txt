@@ -1,0 +1,25 @@
+AISLE 0 · 07   /   Models and sources
+
+Kenney • Furniture Kit / Furniture Pack 1.0 • CC0
+https://opengameart.org/content/furniture-kit
+https://opengameart.org/sites/default/files/kenney_furniturePack.zip
+SHA256 68afa4e6dc8a53942379fb47f1e84ec735d46b77bb1c1ceb968e245693dde067
+Models/desk.obj, lampRoundTable.obj and radio.obj. Rescaled, reoriented
+and combined into desk.obj with a work mat, lamp, radio and sign frame.
+
+Code Inferno Games • 3D Keycard • CC0
+https://opengameart.org/content/3d-keycard
+https://opengameart.org/sites/default/files/keycard3d.zip
+SHA256 257b4f7e4f459f74d9dddb3c9856ad7931cfbb84b356dc9b2f2fb4591ebe7125
+3d/keycard.obj. Remapped, resized and fitted with a clip to make badge.obj.
+
+Original additions for stage 07 • CC0
+Fuse, receipt fragments, labels, light indicator, extra geometry and night.png.
+https://creativecommons.org/publicdomain/zero/1.0/
+Sign lettering uses Barlow Condensed Bold by Jeremy Tribby (SIL OFL).
+https://fonts.google.com/specimen/Barlow+Condensed
+No external fonts required. The character Mara Vale and its ID are fictional.
+
+Exported in Blender 4.3.2 as triangulated OBJ, Y up, forward -Z, with UV,
+normals and relative MTL texture paths. This pack only covers the new items.
+The stage 06 Backrooms scene retains its separate credits and CC BY 4.0 license.

@@ -1,0 +1,12 @@
+newmtl wallphone
+Kd 1.0 1.0 1.0
+map_Kd wallphone.png
+
+newmtl glass_b
+Kd 1.0 1.0 1.0
+map_Kd glass_b.png
+
+newmtl light_red
+Kd 1.0 1.0 1.0
+map_Kd light_red.png
+

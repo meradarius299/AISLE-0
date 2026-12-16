@@ -1,0 +1,20 @@
+AISLE 0 audio
+
+The interface and foley clips are edits, layers and mixes of Kenney assets
+released under CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/).
+
+https://kenney.nl/assets/interface-sounds
+    Navigation, adjustment, confirmation, back, denied and card reader.
+https://kenney.nl/assets/impact-sounds
+    Footsteps, pursuit, object impacts, capture and industrial ambience.
+https://kenney.nl/assets/rpg-audio
+    Footsteps, fabric, journal, inventory, locks, doors, register and creaks.
+https://kenney.nl/assets/casino-audio
+    Cards, small objects, batteries, medicine and register.
+
+menu.wav and score.wav are original compositions with synthesized piano
+and pads. The engine and room backgrounds use filtered noise, harmonics
+and simulated reflections. Plant and attic also use the CC0 sounds above.
+
+Playback format is signed 16-bit PCM WAV at 24000 Hz, up to 60 seconds.
+menu.wav is stereo. Effects and in-game music are mono for XAudio2 mixing.

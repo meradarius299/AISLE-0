@@ -1,0 +1,9 @@
+player_step.wav
+
+Adapted from footstep_carpet_000.ogg and footstep_carpet_003.ogg
+in Impact Sounds 1.0 by Kenney, released under CC0 1.0.
+https://kenney.nl/assets/impact-sounds
+https://creativecommons.org/publicdomain/zero/1.0/
+
+The short heel and sole contacts were filtered, mixed and converted to
+mono 24 kHz PCM for the player's footsteps.

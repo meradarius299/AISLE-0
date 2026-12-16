@@ -1,0 +1,56 @@
+newmtl walls
+Kd 1 1 1
+map_Kd walls.jpg
+
+newmtl lamp
+Kd 1 1 1
+map_Kd walls.jpg
+
+newmtl arc0
+Kd 1 1 1
+map_Kd arc0.jpg
+
+newmtl arc1
+Kd 1 1 1
+map_Kd arc1.jpg
+
+newmtl arc2
+Kd 1 1 1
+map_Kd arc2.jpg
+
+newmtl arc3
+Kd 1 1 1
+map_Kd arc3.jpg
+
+newmtl horn
+Kd 1 1 1
+map_Kd horn.jpg
+
+newmtl red0
+Kd 1 1 1
+map_Kd red0.jpg
+
+newmtl red1
+Kd 1 1 1
+map_Kd red1.jpg
+
+newmtl red2
+Kd 1 1 1
+map_Kd red2.jpg
+
+newmtl rug
+Kd 1 1 1
+map_Kd rug.jpg
+
+newmtl black
+Kd 1 1 1
+map_Kd walls.jpg
+
+newmtl oak
+Kd 1 1 1
+map_Kd walls.jpg
+
+newmtl iron
+Kd 1 1 1
+map_Kd walls.jpg
+

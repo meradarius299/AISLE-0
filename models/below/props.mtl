@@ -1,0 +1,16 @@
+newmtl tree
+Kd 1 1 1
+map_Kd pine.png
+
+newmtl balloon
+Kd 1 1 1
+map_Kd balloon.jpeg
+
+newmtl pills
+Kd 1 1 1
+map_Kd pills.png
+
+newmtl smiler
+Kd 1 1 1
+map_Kd smiler.png
+

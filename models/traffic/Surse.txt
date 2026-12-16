@@ -1,0 +1,41 @@
+AISLE 0 · 03.6 · Sursele modelelor 3D
+
+Modelele folosite în joc se află în subdirectorul passenger.
+Sursa este arhiva generic-passenger-car-pack.zip furnizată pentru proiect.
+Am exportat caroseriile și roțile din source/fab.fbx în metri, cu fața spre
+−Z și axa verticală Y. Hatchback-ul este parcat lângă magazin. Celelalte
+nouă modele formează grupul din care se aleg șase mașini pentru trafic.
+
+Texturile provin din directorul textures al arhivei. Pentru Coupe am
+folosit wheel_1_Diffuse.png, deoarece wheel_F_Diffuse.png lipsește.
+Materialele folosesc coordonatele UV originale cu decalaje întregi pe U.
+Shaderul basic.frag distinge astfel caroseria (0), geamurile (2),
+farurile (4), stopurile (6) și celelalte lentile (8).
+
+Modelele anterioare, păstrate separat în directorul traffic
+Free Low Poly Vehicles Pack by Rgsdev
+Autor – Raphael Gonçalves (Rgsdev)
+Licență declarată de autor – CC0 1.0
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Pagina de unde a fost luat pachetul
+https://opengameart.org/content/free-low-poly-vehicles-pack
+
+Arhiva FBX originală
+https://opengameart.org/sites/default/files/free_low_poly_vehicles_pack_by_rgsdev.zip
+
+Același pachet pe Sketchfab, pentru vizualizare 3D
+https://sketchfab.com/3d-models/free-low-poly-vehicles-pack-cb7640039e7a40679a53be705ebff50e
+
+Variante folosite – Sedan, SUV, Taxi, Van, Hatchback, Sports.
+În Blender 4.3.2 am adaptat scara și axele, am separat roțile și am
+refăcut UV-urile pentru materiale. Culorile originale erau definite în
+FBX. PNG-urile sunt atlase create pentru acest proiect, cu ajustări de
+culoare, plăcuțe fictive și detalii. Caroseriile folosesc orientarea -Z
+și axa verticală Y. Fiecare model *_wheel.obj are originea pe osie și
+se refolosește de patru ori. Cele două variante OBJ folosesc același PNG.
+
+Zona de întoarcere turn.obj este o extensie adaptată în Blender la strada
+din PG_PROJECT.zip. turn_color.jpg și turn_spec.jpg provin din copiile
+redimensionate ale texturilor straight_color.jpg și straight_spec.jpg.
+Resursele străzii se supun licenței lor inițiale, separat de pachetul Rgsdev.

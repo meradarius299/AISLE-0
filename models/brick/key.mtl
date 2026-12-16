@@ -1,0 +1,3 @@
+newmtl key
+Kd 1 1 1
+map_Kd key.png
