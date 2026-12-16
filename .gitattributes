@@ -13,3 +13,6 @@ shaders/** -text
 *.webp binary
 *.mp4 binary
 *.gif binary
+OpenGL_dev_libs/** linguist-vendored
+stb_image.h linguist-vendored
+tiny_obj_loader.h linguist-vendored
