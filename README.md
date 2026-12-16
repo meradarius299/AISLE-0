@@ -52,6 +52,8 @@ Cele opt secvențe sunt capturate direct din motorul jocului, cu muzică și efe
 
 La fiecare pornire cu acces la internet, jocul instalat verifică ultima versiune publicată pe GitHub. Dacă găsește o versiune mai nouă, apare fereastra **Update available**, cu numărul versiunii și dimensiunea descărcării. Alege **Update** pentru instalare sau **Play current version** pentru a continua tura. Dacă ești offline sau verificarea expiră, jocul pornește cu versiunea instalată.
 
+<p align="center"><img src="docs/media/update.png" width="460" alt="Notificarea de actualizare de la v0002 la v0003, cu opțiunile Play current version și Update"></p>
+
 Pentru notificări pe GitHub la fiecare publicare, alege **Watch → Custom → Releases** în partea de sus a paginii proiectului.
 
 ### Comenzi
